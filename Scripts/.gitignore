@@ -1,0 +1,13 @@
+# k6 reports
+summary.html
+*.html
+
+# Node modules (if any)
+node_modules/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
