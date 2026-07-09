@@ -17,7 +17,7 @@ This project demonstrates performance testing using k6 to evaluate application r
 ## Test Scenario
 - Simulated 10 virtual users
 - Test Duration: 10 secounds
-- Endpoint Tested: [URL]
+- Endpoint Tested: ['https://test.k6.io']
 
 ## Metrics Measured
 - Response Time
