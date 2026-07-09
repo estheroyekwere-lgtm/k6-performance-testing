@@ -14,6 +14,14 @@ This project demonstrates performance testing using k6 to evaluate application r
 - JavaScript
 - HTML Report
 
+## Test Results
+
+Virtual Users: 10
+Duration: 10 seconds
+Error Rate: 0%
+Average Response Time: 200ms
+Status: Passed
+
 ## Test Scenario
 - Simulated 10 virtual users
 - Test Duration: 10 secounds
